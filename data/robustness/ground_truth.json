@@ -1,0 +1,212 @@
+[
+  {
+    "pair": 1,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_001.pdf",
+    "po_file": "purchase_order_001.pdf"
+  },
+  {
+    "pair": 2,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_002.pdf",
+    "po_file": "purchase_order_002.pdf"
+  },
+  {
+    "pair": 3,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_003.pdf",
+    "po_file": "purchase_order_003.pdf"
+  },
+  {
+    "pair": 4,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_004.pdf",
+    "po_file": "purchase_order_004.pdf"
+  },
+  {
+    "pair": 5,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_005.pdf",
+    "po_file": "purchase_order_005.pdf"
+  },
+  {
+    "pair": 6,
+    "scenario": "clean",
+    "expected_mismatch": false,
+    "invoice_file": "invoice_006.pdf",
+    "po_file": "purchase_order_006.pdf"
+  },
+  {
+    "pair": 7,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_007.pdf",
+    "po_file": "purchase_order_007.pdf"
+  },
+  {
+    "pair": 8,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_008.pdf",
+    "po_file": "purchase_order_008.pdf"
+  },
+  {
+    "pair": 9,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_009.pdf",
+    "po_file": "purchase_order_009.pdf"
+  },
+  {
+    "pair": 10,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_010.pdf",
+    "po_file": "purchase_order_010.pdf"
+  },
+  {
+    "pair": 11,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_011.pdf",
+    "po_file": "purchase_order_011.pdf"
+  },
+  {
+    "pair": 12,
+    "scenario": "vendor_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_012.pdf",
+    "po_file": "purchase_order_012.pdf"
+  },
+  {
+    "pair": 13,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_013.pdf",
+    "po_file": "purchase_order_013.pdf"
+  },
+  {
+    "pair": 14,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_014.pdf",
+    "po_file": "purchase_order_014.pdf"
+  },
+  {
+    "pair": 15,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_015.pdf",
+    "po_file": "purchase_order_015.pdf"
+  },
+  {
+    "pair": 16,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_016.pdf",
+    "po_file": "purchase_order_016.pdf"
+  },
+  {
+    "pair": 17,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_017.pdf",
+    "po_file": "purchase_order_017.pdf"
+  },
+  {
+    "pair": 18,
+    "scenario": "quantity_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_018.pdf",
+    "po_file": "purchase_order_018.pdf"
+  },
+  {
+    "pair": 19,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_019.pdf",
+    "po_file": "purchase_order_019.pdf"
+  },
+  {
+    "pair": 20,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_020.pdf",
+    "po_file": "purchase_order_020.pdf"
+  },
+  {
+    "pair": 21,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_021.pdf",
+    "po_file": "purchase_order_021.pdf"
+  },
+  {
+    "pair": 22,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_022.pdf",
+    "po_file": "purchase_order_022.pdf"
+  },
+  {
+    "pair": 23,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_023.pdf",
+    "po_file": "purchase_order_023.pdf"
+  },
+  {
+    "pair": 24,
+    "scenario": "missing_item",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_024.pdf",
+    "po_file": "purchase_order_024.pdf"
+  },
+  {
+    "pair": 25,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_025.pdf",
+    "po_file": "purchase_order_025.pdf"
+  },
+  {
+    "pair": 26,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_026.pdf",
+    "po_file": "purchase_order_026.pdf"
+  },
+  {
+    "pair": 27,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_027.pdf",
+    "po_file": "purchase_order_027.pdf"
+  },
+  {
+    "pair": 28,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_028.pdf",
+    "po_file": "purchase_order_028.pdf"
+  },
+  {
+    "pair": 29,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_029.pdf",
+    "po_file": "purchase_order_029.pdf"
+  },
+  {
+    "pair": 30,
+    "scenario": "subtotal_mismatch",
+    "expected_mismatch": true,
+    "invoice_file": "invoice_030.pdf",
+    "po_file": "purchase_order_030.pdf"
+  }
+]

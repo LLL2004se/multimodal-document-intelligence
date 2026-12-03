@@ -1,0 +1,306 @@
+{
+  "evaluation": "Synthetic invoice-PO reconciliation",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "true_positives": 6,
+    "true_negatives": 24,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "pairs_evaluated": 30
+  },
+  "evaluation_failures": [],
+  "results": [
+    {
+      "pair": 1,
+      "invoice": "invoice_001.pdf",
+      "purchase_order": "purchase_order_001.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 2,
+      "invoice": "invoice_002.pdf",
+      "purchase_order": "purchase_order_002.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 3,
+      "invoice": "invoice_003.pdf",
+      "purchase_order": "purchase_order_003.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 4,
+      "invoice": "invoice_004.pdf",
+      "purchase_order": "purchase_order_004.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 5,
+      "invoice": "invoice_005.pdf",
+      "purchase_order": "purchase_order_005.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "pair": 6,
+      "invoice": "invoice_006.pdf",
+      "purchase_order": "purchase_order_006.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 7,
+      "invoice": "invoice_007.pdf",
+      "purchase_order": "purchase_order_007.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 8,
+      "invoice": "invoice_008.pdf",
+      "purchase_order": "purchase_order_008.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 9,
+      "invoice": "invoice_009.pdf",
+      "purchase_order": "purchase_order_009.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 10,
+      "invoice": "invoice_010.pdf",
+      "purchase_order": "purchase_order_010.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "pair": 11,
+      "invoice": "invoice_011.pdf",
+      "purchase_order": "purchase_order_011.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 12,
+      "invoice": "invoice_012.pdf",
+      "purchase_order": "purchase_order_012.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 13,
+      "invoice": "invoice_013.pdf",
+      "purchase_order": "purchase_order_013.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 14,
+      "invoice": "invoice_014.pdf",
+      "purchase_order": "purchase_order_014.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 15,
+      "invoice": "invoice_015.pdf",
+      "purchase_order": "purchase_order_015.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "pair": 16,
+      "invoice": "invoice_016.pdf",
+      "purchase_order": "purchase_order_016.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 17,
+      "invoice": "invoice_017.pdf",
+      "purchase_order": "purchase_order_017.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 18,
+      "invoice": "invoice_018.pdf",
+      "purchase_order": "purchase_order_018.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 19,
+      "invoice": "invoice_019.pdf",
+      "purchase_order": "purchase_order_019.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 20,
+      "invoice": "invoice_020.pdf",
+      "purchase_order": "purchase_order_020.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "pair": 21,
+      "invoice": "invoice_021.pdf",
+      "purchase_order": "purchase_order_021.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 22,
+      "invoice": "invoice_022.pdf",
+      "purchase_order": "purchase_order_022.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 23,
+      "invoice": "invoice_023.pdf",
+      "purchase_order": "purchase_order_023.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 24,
+      "invoice": "invoice_024.pdf",
+      "purchase_order": "purchase_order_024.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 25,
+      "invoice": "invoice_025.pdf",
+      "purchase_order": "purchase_order_025.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "pair": 26,
+      "invoice": "invoice_026.pdf",
+      "purchase_order": "purchase_order_026.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 27,
+      "invoice": "invoice_027.pdf",
+      "purchase_order": "purchase_order_027.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 28,
+      "invoice": "invoice_028.pdf",
+      "purchase_order": "purchase_order_028.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 29,
+      "invoice": "invoice_029.pdf",
+      "purchase_order": "purchase_order_029.pdf",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 30,
+      "invoice": "invoice_030.pdf",
+      "purchase_order": "purchase_order_030.pdf",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "PRICE_MISMATCH"
+      ]
+    }
+  ],
+  "note": "Evaluation uses clean, synthetically generated PDFs. Results do not represent real-world reconciliation performance."
+}

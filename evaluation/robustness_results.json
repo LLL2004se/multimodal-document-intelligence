@@ -1,0 +1,375 @@
+{
+  "evaluation": "Diverse synthetic reconciliation robustness",
+  "overall_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "true_positives": 24,
+    "true_negatives": 6,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "pairs_evaluated": 30
+  },
+  "scenario_metrics": {
+    "clean": {
+      "correct": 6,
+      "evaluated": 6,
+      "accuracy": 1.0
+    },
+    "vendor_mismatch": {
+      "correct": 6,
+      "evaluated": 6,
+      "accuracy": 1.0
+    },
+    "quantity_mismatch": {
+      "correct": 6,
+      "evaluated": 6,
+      "accuracy": 1.0
+    },
+    "missing_item": {
+      "correct": 6,
+      "evaluated": 6,
+      "accuracy": 1.0
+    },
+    "subtotal_mismatch": {
+      "correct": 6,
+      "evaluated": 6,
+      "accuracy": 1.0
+    }
+  },
+  "evaluation_failures": [],
+  "results": [
+    {
+      "pair": 1,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 2,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 3,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 4,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 5,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 6,
+      "scenario": "clean",
+      "expected_mismatch": false,
+      "predicted_mismatch": false,
+      "correct": true,
+      "outcome": "TRUE NEGATIVE",
+      "discrepancy_codes": []
+    },
+    {
+      "pair": 7,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 8,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 9,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 10,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 11,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 12,
+      "scenario": "vendor_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "VENDOR_MISMATCH"
+      ]
+    },
+    {
+      "pair": 13,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 14,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 15,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 16,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 17,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 18,
+      "scenario": "quantity_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "TOTAL_MISMATCH",
+        "QUANTITY_MISMATCH"
+      ]
+    },
+    {
+      "pair": 19,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 20,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 21,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 22,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 23,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 24,
+      "scenario": "missing_item",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "ITEM_NOT_IN_PO",
+        "ITEM_MISSING_FROM_INVOICE"
+      ]
+    },
+    {
+      "pair": 25,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    },
+    {
+      "pair": 26,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    },
+    {
+      "pair": 27,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    },
+    {
+      "pair": 28,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    },
+    {
+      "pair": 29,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    },
+    {
+      "pair": 30,
+      "scenario": "subtotal_mismatch",
+      "expected_mismatch": true,
+      "predicted_mismatch": true,
+      "correct": true,
+      "outcome": "TRUE POSITIVE",
+      "discrepancy_codes": [
+        "INVOICE_SUBTOTAL_MISMATCH"
+      ]
+    }
+  ],
+  "note": "Results use clean synthetic PDFs and do not represent real-world OCR or reconciliation performance."
+}

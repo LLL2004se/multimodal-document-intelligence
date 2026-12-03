@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/uploads/
+data/documents.db
+*.pyc
+# Backup files
+*_backup.py
