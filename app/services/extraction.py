@@ -136,7 +136,7 @@ def extract_with_regex(text: str, confidence: float = 0.0) -> DocumentData:
     def find(pattern):
         m = re.search(pattern, text, re.I | re.M)
         return m.group(1).strip() if m else None
-    number = find(r"(?:invoice\s*(?:no|number|#)|purchase\s*order\s*(?:no|number|#)|\bPO\s*#?)\s*[:#\-]?\s*([A-Z0-9][A-Z0-9\-\/]+)")
+    number = find(r"(?:invoice\s*(?:no|number|#)|purchase\s*order\s*(?:no|number|#)|\bPO\s*(?:no|number|#)?)\s*[:#\-]?\s*([A-Z0-9][A-Z0-9\-\/]+)")
     vendor = find(r"(?:vendor|supplier|from)\s*[:\-]\s*(.+)")
     date = find(r"(?:invoice\s*date|date)\s*[:\-]\s*(\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/]\d{1,2}[-/]\d{2,4})")
     currency = "USD" if "$" in text else ("INR" if "₹" in text or "INR" in text else "USD")
