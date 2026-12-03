@@ -75,6 +75,60 @@ def extract_line_items_from_boxes(page_boxes: list[dict]) -> list[LineItem]:
 
     return items
 
+def extract_total_from_boxes(page_boxes: list[dict]):
+    """Recover grand total using OCR word coordinates."""
+
+    for page in page_boxes:
+        words = page["words"]
+
+        for grand in words:
+            if grand["text"].strip().lower() != "grand":
+                continue
+
+            grand_center = grand["top"] + grand["height"] / 2
+
+            for total in words:
+                if total["text"].strip().lower().rstrip(":") != "total":
+                    continue
+
+                total_center = total["top"] + total["height"] / 2
+
+                if abs(grand_center - total_center) > 20:
+                    continue
+
+                label_right = max(
+                    grand["left"] + grand["width"],
+                    total["left"] + total["width"],
+                )
+
+                row_center = (grand_center + total_center) / 2
+
+                amounts = []
+
+                for word in words:
+                    word_center = word["top"] + word["height"] / 2
+
+                    if word["left"] <= label_right:
+                        continue
+
+                    if abs(word_center - row_center) > 20:
+                        continue
+
+                    value = word["text"].strip()
+
+                    if re.fullmatch(
+                        r"[$€£₹]?\s*\d[\d,]*(?:\.\d{1,2})?",
+                        value,
+                    ):
+                        amount = _money(value)
+
+                        if amount is not None:
+                            amounts.append((word["left"], amount))
+
+                if amounts:
+                    return max(amounts, key=lambda item: item[0])[1]
+
+    return None
 
 def extract_with_regex(text: str, confidence: float = 0.0) -> DocumentData:
     low = text.lower()
@@ -132,6 +186,18 @@ def extract_document(path: str, work_dir: str) -> tuple[DocumentData, str, list[
         full_text,
         sum(conf) / len(conf) if conf else 0
     )
+
+    if data.total is None:
+        recovered_total = extract_total_from_boxes(boxes)
+
+        if recovered_total is not None:
+            data.total = recovered_total
+            data.warnings = [
+                warning for warning in data.warnings
+                if warning != "Total was not found."
+            ]
+            data.confidence = min(1.0, data.confidence + 0.05)
+
 
     # Prefer coordinate-based OCR line-item extraction.
     coordinate_items = extract_line_items_from_boxes(boxes)

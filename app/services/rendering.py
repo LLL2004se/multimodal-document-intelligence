@@ -4,7 +4,7 @@ import pymupdf
 from PIL import Image
 
 
-def render_document(path: str, output_dir: str, dpi: int = 180) -> list[str]:
+def render_document(path: str, output_dir: str, dpi: int = 216) -> list[str]:
     """Render PDF pages or normalize an image into PNG pages."""
 
     src = Path(path)
