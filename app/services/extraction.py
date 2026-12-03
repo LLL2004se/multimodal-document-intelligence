@@ -10,6 +10,72 @@ def _money(value):
     try: return float(re.sub(r"[$,\s]", "", value))
     except (ValueError, TypeError): return None
 
+
+def extract_line_items_from_boxes(page_boxes: list[dict]) -> list[LineItem]:
+    """Extract invoice line items by grouping OCR words into their original lines."""
+
+    grouped_lines = {}
+
+    for page in page_boxes:
+        for word in page["words"]:
+            # Use Tesseract's original line metadata.
+            line_key = (
+                page["page"],
+                word.get("block_num", 0),
+                word.get("par_num", 0),
+                word.get("line_num", 0),
+            )
+
+            grouped_lines.setdefault(line_key, []).append(word)
+
+    items = []
+
+    for words in grouped_lines.values():
+        words = sorted(words, key=lambda word: word["left"])
+
+        line = " ".join(word["text"] for word in words).strip()
+
+        # Expected structure:
+        # Description | Quantity | Unit Price | Amount
+        pattern = (
+            r"^(.+?)\s+"
+            r"(\d+(?:\.\d+)?)\s+"
+            r"[$₹€£]?\s*([\d,]+(?:\.\d{1,2})?)\s+"
+            r"[$₹€£]?\s*([\d,]+(?:\.\d{1,2})?)\s*$"
+        )
+
+        match = re.match(pattern, line)
+
+        if not match:
+            continue
+
+        description = match.group(1).strip()
+
+        if any(
+            keyword in description.lower()
+            for keyword in ("description", "item", "subtotal", "total")
+        ):
+            continue
+
+        quantity = float(match.group(2))
+        unit_price = _money(match.group(3))
+        amount = _money(match.group(4))
+
+        if unit_price is None or amount is None:
+            continue
+
+        items.append(
+            LineItem(
+                description=description,
+                quantity=quantity,
+                unit_price=unit_price,
+                amount=amount,
+            )
+        )
+
+    return items
+
+
 def extract_with_regex(text: str, confidence: float = 0.0) -> DocumentData:
     low = text.lower()
     dtype = "invoice" if "invoice" in low else ("purchase_order" if "purchase order" in low or re.search(r"\bpo\b", low) else "unknown")
@@ -43,17 +109,46 @@ def extract_with_regex(text: str, confidence: float = 0.0) -> DocumentData:
         document_date=date, currency=currency, subtotal=subtotal, tax=tax, total=total,
         line_items=items, confidence=score, warnings=warnings)
 
+
 def extract_document(path: str, work_dir: str) -> tuple[DocumentData, str, list[dict]]:
     pages = render_document(path, work_dir)
     texts, boxes, conf = [], [], []
+
     for page_no, page in enumerate(pages, 1):
         result = ocr_image(page)
+
         texts.append(f"\\n--- PAGE {page_no} ---\\n{result['text']}")
-        boxes.append({"page": page_no, "words": result["boxes"]})
+
+        boxes.append({
+            "page": page_no,
+            "words": result["boxes"]
+        })
+
         conf.append(result["mean_confidence"])
+
     full_text = "\\n".join(texts)
-    data = extract_with_regex(full_text, sum(conf)/len(conf) if conf else 0)
+
+    data = extract_with_regex(
+        full_text,
+        sum(conf) / len(conf) if conf else 0
+    )
+
+    # Prefer coordinate-based OCR line-item extraction.
+    coordinate_items = extract_line_items_from_boxes(boxes)
+
+    if coordinate_items:
+        data.line_items = coordinate_items
+
+        # Remove the warning if line items were successfully recovered.
+        data.warnings = [
+            warning for warning in data.warnings
+            if "No line items were parsed" not in warning
+        ]
+
+        data.confidence = min(1.0, data.confidence + 0.10)
+
     return data, full_text, boxes
+
 
 def map_field_evidence(
     data: DocumentData,
