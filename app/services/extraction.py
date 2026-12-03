@@ -38,11 +38,11 @@ def extract_line_items_from_boxes(page_boxes: list[dict]) -> list[LineItem]:
         # Expected structure:
         # Description | Quantity | Unit Price | Amount
         pattern = (
-            r"^(.+?)\s+"
-            r"(\d+(?:\.\d+)?)\s+"
-            r"[$₹€£]?\s*([\d,]+(?:\.\d{1,2})?)\s+"
-            r"[$₹€£]?\s*([\d,]+(?:\.\d{1,2})?)\s*$"
-        )
+    r"^(.+?)\s+"
+    r"(\d+(?:\.\d+)?)\s+"
+    r"\$?\s*([\d,]+(?:\.\d{1,2})?)\s+"
+    r"\$?\s*([\d,]+(?:\.\d{1,2})?)\s*$"
+)
 
         match = re.match(pattern, line)
 
